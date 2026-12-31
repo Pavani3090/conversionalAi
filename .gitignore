@@ -1,0 +1,41 @@
+# Python
+__pycache__/
+*.pyc
+*.pyo
+*.pyd
+.Python
+env/
+.env
+.venv/
+venv/
+*/venv/
+
+node_modules
+
+# Database files
+*.db
+*.sqlite3
+telugu_english_learning.db
+
+# Logs
+*.log
+
+# IDE and editor files
+.vscode/
+.idea/
+*.swp
+*.swo
+
+# Instance folder
+instance/
+
+# Test files
+test.py/
+
+# inferencing files
+hpc_inference/
+
+.ipynb_checkpoints/
+*.env
+
+*tmpclaude*
